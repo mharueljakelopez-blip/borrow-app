@@ -1,0 +1,122 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f6f6f6;
+  margin: 0;
+}
+
+/* CONTAINER */
+.container {
+  padding: 20px;
+  padding-bottom: 90px;
+}
+
+/* HEADINGS */
+h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #c62828;
+  color: white;
+  font-weight: bold;
+}
+
+/* AVATAR */
+.avatar {
+  width: 60px;
+  height: 60px;
+  background: #ddd;
+  border-radius: 50%;
+  margin: 10px auto;
+}
+
+.avatar.big {
+  width: 90px;
+  height: 90px;
+}
+
+/* PROFILE BOX */
+.profile-box {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.logout {
+  margin-top: 15px;
+  background: #999;
+}
+
+/* HISTORY CARDS */
+.history-card {
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.status {
+  float: right;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.pending {
+  background: #ffe082;
+}
+
+.returned {
+  background: #c8e6c9;
+}
+
+/* NAVBAR */
+.nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  background: white;
+  border-top: 1px solid #ddd;
+}
+
+.nav div {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  color: #777;
+  font-size: 12px;
+}
+
+.nav i {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+
+/* PAGE CONTROL */
+.hidden {
+  display: none;
+}

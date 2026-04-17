@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Borrow App</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- BORROW -->
+  <div id="borrow" class="page">
+    <h1>Create Account</h1>
+    <p class="subtitle">Sign up to get started</p>
+
+    <div class="avatar"></div>
+
+    <input placeholder="Name">
+    <input placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <select id="item">
+      <option>Select Item</option>
+      <option>Laptop</option>
+      <option>Camera</option>
+      <option>Headphones</option>
+    </select>
+
+    <button onclick="borrowItem()">Borrow</button>
+  </div>
+
+  <!-- HISTORY -->
+  <div id="history" class="page hidden">
+    <h1>Borrowing History</h1>
+    <div id="historyList"></div>
+  </div>
+
+  <!-- PROFILE -->
+  <div id="profile" class="page hidden">
+    <h1>Profile</h1>
+
+    <div class="profile-box">
+      <div class="avatar big"></div>
+
+      <p><b>Name</b><br>Invoker God</p>
+      <p><b>Email</b><br>email@gmail.com</p>
+
+      <button class="logout" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- NAVBAR -->
+<div class="nav">
+  <div onclick="showPage('borrow')"><i class="fa fa-box"></i><span>Borrow</span></div>
+  <div onclick="showPage('history')"><i class="fa fa-clock"></i><span>History</span></div>
+  <div onclick="showPage('profile')"><i class="fa fa-user"></i><span>Profile</span></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
